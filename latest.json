@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "url": "https://license.macbuff.com/download/clip-it?src=update",
-  "notes": "Fixes a crash in Format JSON, screenshots taken while paused, messages under Reduce Motion, and more. Opening the new version replaces the old one."
+  "notes": "Screenshots now reach Clip It! even when Spotlight is not indexing the folder they are saved to. Opening the new version replaces the old one."
 }
