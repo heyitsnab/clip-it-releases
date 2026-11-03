@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "url": "https://license.macbuff.com/download/clip-it?src=update",
-  "notes": "Screenshots now reach Clip It! even when Spotlight is not indexing the folder they are saved to. Opening the new version replaces the old one."
+  "notes": "Screenshots reach Clip It! even when Spotlight on your Mac stops responding. Opening the new version replaces the old one."
 }
