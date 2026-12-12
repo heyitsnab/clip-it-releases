@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.1",
   "url": "https://macbuff.com/download",
-  "notes": "Screenshots reach Clip It! even when Spotlight on your Mac stops responding. Opening the new version replaces the old one."
+  "notes": "Clip It! now takes license keys from macbuff.com and checks them offline, so it stays unlocked without an internet connection. The License window links to your account, help and downloads. Opening the new version replaces the old one."
 }
