@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "url": "https://macbuff.com/download",
-  "notes": "Clip It! now takes license keys from macbuff.com and checks them offline, so it stays unlocked without an internet connection. The License window links to your account, help and downloads. Opening the new version replaces the old one."
+  "notes": "The menu is shorter and can check for updates, and Settings is now five tabs. A search with no matches clears the preview, a history brought over from MacStash or Macopy keeps all its clips, and a paste no longer lands in Clip It! itself. Opening the new version replaces the old one."
 }
