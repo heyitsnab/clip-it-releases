@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.2.1",
   "url": "https://macbuff.com/download",
-  "notes": "The menu is shorter and can check for updates, and Settings is now five tabs. A search with no matches clears the preview, a history brought over from MacStash or Macopy keeps all its clips, and a paste no longer lands in Clip It! itself. To update, open the download, double-click Clip It! and choose Move to Applications. Don't drag it: macOS won't replace the copy that's running."
+  "notes": "Updating no longer needs a drag: from this version on, opening a new version's disk image offers to install it for you. Also new since 1.1: a shorter menu that can check for updates, Settings in five tabs, and fixes for searches with no matches and for histories brought over from MacStash or Macopy. To update this time, open the download and double-click Clip It! (don't drag it: macOS won't replace the copy that's running)."
 }
