@@ -1,5 +1,6 @@
 {
-  "version": "1.2.2",
+  "version": "1.3",
   "url": "https://macbuff.com/download",
-  "notes": "Messages from Clip It! no longer appear in the middle of the screen, where they could cover a dialog's buttons. Also new since 1.1: updates that install without dragging, a shorter menu that can check for updates, and Settings in five tabs. To update, open the download: Clip It! 1.2.1 offers to install it for you. On an older version, double-click Clip It! in the window that opens (don't drag it: macOS won't replace the copy that's running)."
+  "notes": "From this version on, updating is one click: Clip It! downloads and installs new versions itself, from a bar under your clips. Also new: a paste waits for the app it is headed for, numbers can be searched for, and the picker says when saving is paused. To get this one, open the download: Clip It! 1.2.1 or 1.2.2 offers to install it for you. On an older version, double-click Clip It! in the window that opens (don't drag it: macOS won't replace the copy that's running).",
+  "changes": "Updates install with one click. A paste waits for the app it is headed for, numbers can be searched for, ⌘V works on every keyboard layout, and the picker says when saving is paused."
 }
