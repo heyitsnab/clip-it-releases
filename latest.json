@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "url": "https://macbuff.com/download",
-  "notes": "Updating no longer needs a drag: from this version on, opening a new version's disk image offers to install it for you. Also new since 1.1: a shorter menu that can check for updates, Settings in five tabs, and fixes for searches with no matches and for histories brought over from MacStash or Macopy. To update this time, open the download and double-click Clip It! (don't drag it: macOS won't replace the copy that's running)."
+  "notes": "Messages from Clip It! no longer appear in the middle of the screen, where they could cover a dialog's buttons. Also new since 1.1: updates that install without dragging, a shorter menu that can check for updates, and Settings in five tabs. To update, open the download: Clip It! 1.2.1 offers to install it for you. On an older version, double-click Clip It! in the window that opens (don't drag it: macOS won't replace the copy that's running)."
 }
