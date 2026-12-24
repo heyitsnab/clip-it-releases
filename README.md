@@ -15,8 +15,8 @@ Requires macOS 13 or later. Universal — Apple Silicon and Intel.
 
 ## What `latest.json` is
 
-MacBuff apps fetch this file at most once a day and tells you when a newer version
-exists. It never installs anything on its own.
+Clip It! fetches this file about once a day and tells you when a newer version
+exists. It downloads and installs that version only when you click to update.
 
 ```json
 { "version": "1.1", "url": "https://macbuff.com/download", "notes": "…" }
@@ -52,4 +52,4 @@ those repositories: the URLs are compiled into the old apps.
 
 ## Support
 
-Something broken? Email the address in the app under **Settings → Help**.
+Something broken? Email the address in the app under **Settings → About**.
